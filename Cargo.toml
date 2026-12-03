@@ -1,5 +1,5 @@
 [workspace]
-members = ["2025/*"]
+members = ["2025/*", "2026/*"]
 resolver = "3"
 
 [workspace.package]
